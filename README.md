@@ -13,17 +13,9 @@
 
 ---
 
-## Overview
-
-**ctxgen** eliminates the tedious task of copying and pasting individual source files when providing project context to AI models. Whether you need to feed an entire codebase or just a few specific files into an LLM, ctxgen scans your workspace, presents a clear directory tree, lets you interactively toggle what matters, and outputs a neatly delimited text file ready for your prompt — in seconds.
-
-> [!NOTE]  
-> Easily pack your project repository into a clean, structured prompt context for ChatGPT, Claude, Gemini, or any other LLM.
-
----
-
 ## Table of Contents
 
+- [Overview](#overview)
 - [Showcase](#showcase)
 - [Features](#features)
 - [Interactive Controls](#interactive-controls)
@@ -41,6 +33,15 @@
 - [Project Structure](#project-structure)
 - [Author](#author)
 - [License](#license)
+
+---
+
+## Overview
+
+**ctxgen** eliminates the tedious task of copying and pasting individual source files when providing project context to AI models. Whether you need to feed an entire codebase or just a few specific files into an LLM, ctxgen scans your workspace, presents a clear directory tree, lets you interactively toggle what matters, and outputs a neatly delimited text file ready for your prompt — in seconds.
+
+> [!NOTE]
+> Easily pack your project repository into a clean, structured prompt context for ChatGPT, Claude, Gemini, or any other LLM.
 
 ---
 
@@ -93,7 +94,7 @@ cd ctxgen
 
 ### 2. Create the virtual environment
 
-> [!NOTE]  
+> [!NOTE]
 > Creating the virtual environment is **required** for ctxgen to work correctly.  
 > The root `ctxgen` launcher uses the Python interpreter located at `.venv/bin/python`. Therefore, the `.venv` directory must exist before running the application.
 
@@ -101,7 +102,7 @@ cd ctxgen
 python3 -m venv .venv
 ```
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > Do not skip this step. The `ctxgen` launcher is configured to use the project's `.venv` Python interpreter instead of the system Python installation.
 
 ### 3. Activate the virtual environment (Linux/macOS)
@@ -120,7 +121,7 @@ With the virtual environment activated, install the required dependencies:
 pip install rich InquirerPy
 ```
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > Installing these dependencies inside the `.venv` is required. Do not install them system-wide or rely on `pip install --user`.
 
 After installation, you can deactivate the environment:
@@ -137,7 +138,7 @@ You do not need to activate `.venv` every time you run `ctxgen`. The root launch
 chmod +x ctxgen
 ```
 
-> [!TIP]  
+> [!TIP]
 > The root `ctxgen` script acts as the entry-point runner, locating the project directory and launching the application with its dedicated virtual environment.
 
 ### 6. Create a global symlink (Linux / macOS)
@@ -150,7 +151,7 @@ sudo ln -s "$(pwd)/ctxgen" /usr/local/bin/ctxgen
 
 Once linked, `ctxgen` is available from any terminal session and can be executed from any working directory.
 
-> [!NOTE]  
+> [!NOTE]
 > To uninstall the global command, simply remove the symlink:
 
 ```bash
@@ -211,7 +212,7 @@ ctxgen/
 └── README.md
 ```
 
-> [!NOTE]  
+> [!NOTE]
 > The `.venv` directory is intentionally omitted from the project structure because it is a local virtual environment and should not be committed to version control.
 
 ---
